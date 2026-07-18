@@ -169,3 +169,10 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# Default text normalization
+*                       text=auto eol=lf
+
+# Windows scripts require CRLF
+*.bat                   text eol=crlf
+*.cmd                   text eol=crlf
