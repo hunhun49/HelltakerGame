@@ -1,0 +1,1937 @@
+fileFormatVersion: 2
+guid: 94a08e5c70d7cae418689564568352b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -709321353362684224
+    second: keyObtainEffect_0
+  - first:
+      213: 398158128272895386
+    second: keyObtainEffect_1
+  - first:
+      213: 1197765194677533338
+    second: keyObtainEffect_2
+  - first:
+      213: 1533605478637715700
+    second: keyObtainEffect_3
+  - first:
+      213: 6360086923741532839
+    second: keyObtainEffect_4
+  - first:
+      213: 8702022999781044491
+    second: keyObtainEffect_5
+  - first:
+      213: -8667156405415640343
+    second: keyObtainEffect_6
+  - first:
+      213: -4423895962290202984
+    second: keyObtainEffect_7
+  - first:
+      213: -6045150282072826089
+    second: keyObtainEffect_8
+  - first:
+      213: -4130575637310849210
+    second: keyObtainEffect_9
+  - first:
+      213: -3750989683185797483
+    second: keyObtainEffect_10
+  - first:
+      213: -2551351304077394928
+    second: keyObtainEffect_11
+  - first:
+      213: -1538318224493992703
+    second: keyObtainEffect_12
+  - first:
+      213: -5332227000143515586
+    second: keyObtainEffect_13
+  - first:
+      213: -218170281516321911
+    second: keyObtainEffect_14
+  - first:
+      213: -1928563249416013839
+    second: keyObtainEffect_15
+  - first:
+      213: -367406567460275920
+    second: keyObtainEffect_16
+  - first:
+      213: 5934356605128508673
+    second: keyObtainEffect_17
+  - first:
+      213: -5588703065775942348
+    second: keyObtainEffect_18
+  - first:
+      213: 1317390426801774396
+    second: keyObtainEffect_19
+  - first:
+      213: 3602992955556051839
+    second: keyObtainEffect_20
+  - first:
+      213: -1311547070401703308
+    second: keyObtainEffect_21
+  - first:
+      213: -5211542445415932938
+    second: keyObtainEffect_22
+  - first:
+      213: -2261418027158515093
+    second: keyObtainEffect_23
+  - first:
+      213: 8154345999106511344
+    second: keyObtainEffect_24
+  - first:
+      213: 3987902095083500499
+    second: keyObtainEffect_25
+  - first:
+      213: 8423521746129465157
+    second: keyObtainEffect_26
+  - first:
+      213: -5848981264205449816
+    second: keyObtainEffect_27
+  - first:
+      213: 3886842781619722451
+    second: keyObtainEffect_28
+  - first:
+      213: -5296811823928627963
+    second: keyObtainEffect_29
+  - first:
+      213: -754234241805976547
+    second: keyObtainEffect_30
+  - first:
+      213: -6635014385192390114
+    second: keyObtainEffect_31
+  - first:
+      213: 8518562556174619275
+    second: keyObtainEffect_32
+  - first:
+      213: -8715865276657892843
+    second: keyObtainEffect_33
+  - first:
+      213: 524081143589952854
+    second: keyObtainEffect_34
+  - first:
+      213: -7859682436810120854
+    second: keyObtainEffect_35
+  - first:
+      213: 6087621493414837580
+    second: keyObtainEffect_36
+  - first:
+      213: -2684910089193787261
+    second: keyObtainEffect_37
+  - first:
+      213: -7842616639491471654
+    second: keyObtainEffect_38
+  - first:
+      213: -3737876495710782011
+    second: keyObtainEffect_39
+  - first:
+      213: 868711546563822601
+    second: keyObtainEffect_40
+  - first:
+      213: -6192210900242410896
+    second: keyObtainEffect_41
+  - first:
+      213: -2099142762998669763
+    second: keyObtainEffect_42
+  - first:
+      213: 7799008479776620001
+    second: keyObtainEffect_43
+  - first:
+      213: 6117702230944493007
+    second: keyObtainEffect_44
+  - first:
+      213: 5885964088949541696
+    second: keyObtainEffect_45
+  - first:
+      213: 1709165133871008436
+    second: keyObtainEffect_46
+  - first:
+      213: 1649459048343647450
+    second: keyObtainEffect_47
+  - first:
+      213: -9194252685835612056
+    second: keyObtainEffect_48
+  - first:
+      213: 2127769120549505880
+    second: keyObtainEffect_49
+  - first:
+      213: -3530482321060743342
+    second: keyObtainEffect_50
+  - first:
+      213: 2257342704115406209
+    second: keyObtainEffect_51
+  - first:
+      213: -2021388738246297268
+    second: keyObtainEffect_52
+  - first:
+      213: -7279053495615485813
+    second: keyObtainEffect_53
+  - first:
+      213: -8967042035394175829
+    second: keyObtainEffect_54
+  - first:
+      213: 3115431708250903127
+    second: keyObtainEffect_55
+  - first:
+      213: -5300707746631477375
+    second: keyObtainEffect_56
+  - first:
+      213: 737947788507818461
+    second: keyObtainEffect_57
+  - first:
+      213: 3809087363218394138
+    second: keyObtainEffect_58
+  - first:
+      213: -8094111944039133520
+    second: keyObtainEffect_59
+  - first:
+      213: -271960197694978556
+    second: keyObtainEffect_60
+  - first:
+      213: 5003527039165088440
+    second: keyObtainEffect_61
+  - first:
+      213: 7361318335249399360
+    second: keyObtainEffect_62
+  - first:
+      213: -4682127333272615211
+    second: keyObtainEffect_63
+  - first:
+      213: 8802143914948084795
+    second: keyObtainEffect_64
+  - first:
+      213: 2065099664007849607
+    second: keyObtainEffect_65
+  - first:
+      213: 3582032721471363893
+    second: keyObtainEffect_66
+  - first:
+      213: -1383496309629613845
+    second: keyObtainEffect_67
+  - first:
+      213: -6620059564296323027
+    second: keyObtainEffect_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: keyObtainEffect_0
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 3
+        width: 304
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6c73dbcfbf726f0800000000000000
+      internalID: -709321353362684224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_1
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 42
+        width: 199
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9de32845ba868500800000000000000
+      internalID: 398158128272895386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_2
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 46
+        width: 216
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ab41939115f9010800000000000000
+      internalID: 1197765194677533338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_3
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 267
+        width: 104
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f04bc3be06784510800000000000000
+      internalID: 1533605478637715700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_4
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 278
+        width: 64
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a298362c51934850800000000000000
+      internalID: 6360086923741532839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_5
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 279
+        width: 82
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b017a3120dbc3c870800000000000000
+      internalID: 8702022999781044491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_6
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 280
+        width: 57
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2037a7b2318b780800000000000000
+      internalID: -8667156405415640343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_7
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 278
+        width: 80
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8965864af0a2b92c0800000000000000
+      internalID: -4423895962290202984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_8
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 281
+        width: 52
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f5237d8df4b1ca0800000000000000
+      internalID: -6045150282072826089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_9
+      rect:
+        serializedVersion: 2
+        x: 2347
+        y: 276
+        width: 80
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f3434b75f3da6c0800000000000000
+      internalID: -4130575637310849210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_10
+      rect:
+        serializedVersion: 2
+        x: 2441
+        y: 282
+        width: 51
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5963e89b1cec1fbc0800000000000000
+      internalID: -3750989683185797483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_11
+      rect:
+        serializedVersion: 2
+        x: 2668
+        y: 277
+        width: 77
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01cbc3fa187c79cd0800000000000000
+      internalID: -2551351304077394928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_12
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 283
+        width: 50
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105a685a9bbc6aae0800000000000000
+      internalID: -1538318224493992703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_13
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 238
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30f2b27bcf1006b0800000000000000
+      internalID: -5332227000143515586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_14
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 247
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9833cade847e8fcf0800000000000000
+      internalID: -218170281516321911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_15
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 262
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f77faf41fd5c35e0800000000000000
+      internalID: -1928563249416013839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_16
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 265
+        width: 61
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039726a6ca5b6eaf0800000000000000
+      internalID: -367406567460275920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_17
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 247
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1058d2b04e11b5250800000000000000
+      internalID: 5934356605128508673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_18
+      rect:
+        serializedVersion: 2
+        x: 2012
+        y: 265
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435d9410c20f072b0800000000000000
+      internalID: -5588703065775942348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_19
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 264
+        width: 35
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f15040d9f484210800000000000000
+      internalID: 1317390426801774396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_20
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 249
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b372ce007600230800000000000000
+      internalID: 3602992955556051839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_21
+      rect:
+        serializedVersion: 2
+        x: 2330
+        y: 263
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472908a63e27ccde0800000000000000
+      internalID: -1311547070401703308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_22
+      rect:
+        serializedVersion: 2
+        x: 2355
+        y: 263
+        width: 32
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbdc1102c1eca7b0800000000000000
+      internalID: -5211542445415932938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_23
+      rect:
+        serializedVersion: 2
+        x: 2478
+        y: 250
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b625d8a2944dd90e0800000000000000
+      internalID: -2261418027158515093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_24
+      rect:
+        serializedVersion: 2
+        x: 2650
+        y: 263
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f11f5c8b7e0a2170800000000000000
+      internalID: 8154345999106511344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_25
+      rect:
+        serializedVersion: 2
+        x: 2675
+        y: 262
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3fc70a3dfd75730800000000000000
+      internalID: 3987902095083500499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_26
+      rect:
+        serializedVersion: 2
+        x: 2802
+        y: 253
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f23dbf56c56e470800000000000000
+      internalID: 8423521746129465157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_27
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 35
+        width: 232
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a57e19878e34dea0800000000000000
+      internalID: -5848981264205449816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_28
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 2
+        width: 230
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d81c30aae6d0f530800000000000000
+      internalID: 3886842781619722451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_29
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 2
+        width: 260
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d25a8b5b1fd76b0800000000000000
+      internalID: -5296811823928627963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_30
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 42
+        width: 96
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cf7b304fb6885f0800000000000000
+      internalID: -754234241805976547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_31
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 79
+        width: 51
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12300b0291bbe3a0800000000000000
+      internalID: -6635014385192390114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_32
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 88
+        width: 29
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b825bb5f283083670800000000000000
+      internalID: 8518562556174619275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_33
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 36
+        width: 68
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51205a2a5b60b0780800000000000000
+      internalID: -8715865276657892843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_34
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 91
+        width: 47
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dd82df509e54700800000000000000
+      internalID: 524081143589952854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_35
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 89
+        width: 26
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a616e82577ccce290800000000000000
+      internalID: -7859682436810120854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_36
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 34
+        width: 71
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d3602ae739b7450800000000000000
+      internalID: 6087621493414837580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_37
+      rect:
+        serializedVersion: 2
+        x: 2193
+        y: 95
+        width: 44
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380fdb7cf784dbad0800000000000000
+      internalID: -2684910089193787261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_38
+      rect:
+        serializedVersion: 2
+        x: 2243
+        y: 88
+        width: 24
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad60b85e7bd692390800000000000000
+      internalID: -7842616639491471654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_39
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 31
+        width: 73
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd70ea9125602cc0800000000000000
+      internalID: -3737876495710782011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_40
+      rect:
+        serializedVersion: 2
+        x: 2515
+        y: 95
+        width: 42
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90487398c884e0c00800000000000000
+      internalID: 868711546563822601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_41
+      rect:
+        serializedVersion: 2
+        x: 2563
+        y: 87
+        width: 24
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072dfb47ef8d01aa0800000000000000
+      internalID: -6192210900242410896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_42
+      rect:
+        serializedVersion: 2
+        x: 2583
+        y: 30
+        width: 71
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ed1ae57c85ed2e0800000000000000
+      internalID: -2099142762998669763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_43
+      rect:
+        serializedVersion: 2
+        x: 2837
+        y: 104
+        width: 40
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed385534e4ab3c60800000000000000
+      internalID: 7799008479776620001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_44
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 53
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdaf0d14c176e450800000000000000
+      internalID: 6117702230944493007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_45
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 54
+        width: 40
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b0b8a57252fa150800000000000000
+      internalID: 5885964088949541696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_46
+      rect:
+        serializedVersion: 2
+        x: 1879
+        y: 60
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba4dda32ac28b710800000000000000
+      internalID: 1709165133871008436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_47
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 53
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4b318e34e04e610800000000000000
+      internalID: 1649459048343647450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_48
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 65
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860569d35e3776080800000000000000
+      internalID: -9194252685835612056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_49
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 50
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b0662edba578d10800000000000000
+      internalID: 2127769120549505880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_50
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 69
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257b067c805310fc0800000000000000
+      internalID: -3530482321060743342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_51
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 49
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1855e1fba31b35f10800000000000000
+      internalID: 2257342704115406209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_52
+      rect:
+        serializedVersion: 2
+        x: 2854
+        y: 74
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49badff6a592f3e0800000000000000
+      internalID: -2021388738246297268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_53
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 19
+        width: 38
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8806cc696b9bfa90800000000000000
+      internalID: -7279053495615485813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_54
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 10
+        width: 127
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac955a37caae8380800000000000000
+      internalID: -8967042035394175829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_55
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 0
+        width: 73
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7529844e1ac3c3b20800000000000000
+      internalID: 3115431708250903127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_56
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 16
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1879ed7836a1076b0800000000000000
+      internalID: -5300707746631477375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_57
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 8
+        width: 112
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd92bc49a97bd3a00800000000000000
+      internalID: 737947788507818461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_58
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 0
+        width: 65
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ccf0386c89cd430800000000000000
+      internalID: 3809087363218394138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_59
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 15
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be0d434210fbaf80800000000000000
+      internalID: -8094111944039133520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_60
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 8
+        width: 108
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406885f14adc93cf0800000000000000
+      internalID: -271960197694978556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_61
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 0
+        width: 62
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b24f711559107540800000000000000
+      internalID: 5003527039165088440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_62
+      rect:
+        serializedVersion: 2
+        x: 2354
+        y: 13
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e3c132608a82660800000000000000
+      internalID: 7361318335249399360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_63
+      rect:
+        serializedVersion: 2
+        x: 2386
+        y: 7
+        width: 109
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d683235ffdb50fb0800000000000000
+      internalID: -4682127333272615211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_64
+      rect:
+        serializedVersion: 2
+        x: 2452
+        y: 0
+        width: 59
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34c850414f772a70800000000000000
+      internalID: 8802143914948084795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_65
+      rect:
+        serializedVersion: 2
+        x: 2677
+        y: 12
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78667faf335b8ac10800000000000000
+      internalID: 2065099664007849607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_66
+      rect:
+        serializedVersion: 2
+        x: 2712
+        y: 6
+        width: 99
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b502128cfe5b130800000000000000
+      internalID: 3582032721471363893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_67
+      rect:
+        serializedVersion: 2
+        x: 2781
+        y: 0
+        width: 50
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8867cbf65dccce0800000000000000
+      internalID: -1383496309629613845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: keyObtainEffect_68
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 0
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20c03e96e2d024a0800000000000000
+      internalID: -6620059564296323027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      keyObtainEffect_0: -709321353362684224
+      keyObtainEffect_1: 398158128272895386
+      keyObtainEffect_10: -3750989683185797483
+      keyObtainEffect_11: -2551351304077394928
+      keyObtainEffect_12: -1538318224493992703
+      keyObtainEffect_13: -5332227000143515586
+      keyObtainEffect_14: -218170281516321911
+      keyObtainEffect_15: -1928563249416013839
+      keyObtainEffect_16: -367406567460275920
+      keyObtainEffect_17: 5934356605128508673
+      keyObtainEffect_18: -5588703065775942348
+      keyObtainEffect_19: 1317390426801774396
+      keyObtainEffect_2: 1197765194677533338
+      keyObtainEffect_20: 3602992955556051839
+      keyObtainEffect_21: -1311547070401703308
+      keyObtainEffect_22: -5211542445415932938
+      keyObtainEffect_23: -2261418027158515093
+      keyObtainEffect_24: 8154345999106511344
+      keyObtainEffect_25: 3987902095083500499
+      keyObtainEffect_26: 8423521746129465157
+      keyObtainEffect_27: -5848981264205449816
+      keyObtainEffect_28: 3886842781619722451
+      keyObtainEffect_29: -5296811823928627963
+      keyObtainEffect_3: 1533605478637715700
+      keyObtainEffect_30: -754234241805976547
+      keyObtainEffect_31: -6635014385192390114
+      keyObtainEffect_32: 8518562556174619275
+      keyObtainEffect_33: -8715865276657892843
+      keyObtainEffect_34: 524081143589952854
+      keyObtainEffect_35: -7859682436810120854
+      keyObtainEffect_36: 6087621493414837580
+      keyObtainEffect_37: -2684910089193787261
+      keyObtainEffect_38: -7842616639491471654
+      keyObtainEffect_39: -3737876495710782011
+      keyObtainEffect_4: 6360086923741532839
+      keyObtainEffect_40: 868711546563822601
+      keyObtainEffect_41: -6192210900242410896
+      keyObtainEffect_42: -2099142762998669763
+      keyObtainEffect_43: 7799008479776620001
+      keyObtainEffect_44: 6117702230944493007
+      keyObtainEffect_45: 5885964088949541696
+      keyObtainEffect_46: 1709165133871008436
+      keyObtainEffect_47: 1649459048343647450
+      keyObtainEffect_48: -9194252685835612056
+      keyObtainEffect_49: 2127769120549505880
+      keyObtainEffect_5: 8702022999781044491
+      keyObtainEffect_50: -3530482321060743342
+      keyObtainEffect_51: 2257342704115406209
+      keyObtainEffect_52: -2021388738246297268
+      keyObtainEffect_53: -7279053495615485813
+      keyObtainEffect_54: -8967042035394175829
+      keyObtainEffect_55: 3115431708250903127
+      keyObtainEffect_56: -5300707746631477375
+      keyObtainEffect_57: 737947788507818461
+      keyObtainEffect_58: 3809087363218394138
+      keyObtainEffect_59: -8094111944039133520
+      keyObtainEffect_6: -8667156405415640343
+      keyObtainEffect_60: -271960197694978556
+      keyObtainEffect_61: 5003527039165088440
+      keyObtainEffect_62: 7361318335249399360
+      keyObtainEffect_63: -4682127333272615211
+      keyObtainEffect_64: 8802143914948084795
+      keyObtainEffect_65: 2065099664007849607
+      keyObtainEffect_66: 3582032721471363893
+      keyObtainEffect_67: -1383496309629613845
+      keyObtainEffect_68: -6620059564296323027
+      keyObtainEffect_7: -4423895962290202984
+      keyObtainEffect_8: -6045150282072826089
+      keyObtainEffect_9: -4130575637310849210
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 9b923a4c631790842adfd455a8ba3b00
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6278906033308088035
+    second: HeroSuccess_0
+  - first:
+      213: 574658665171604793
+    second: HeroSuccess_1
+  - first:
+      213: -5571991139326114635
+    second: HeroSuccess_2
+  - first:
+      213: -448187979998794093
+    second: HeroSuccess_3
+  - first:
+      213: -1170190818011807416
+    second: HeroSuccess_4
+  - first:
+      213: -4154913084915183762
+    second: HeroSuccess_5
+  - first:
+      213: 2498823420722112228
+    second: HeroSuccess_6
+  - first:
+      213: -7960225632687377505
+    second: HeroSuccess_7
+  - first:
+      213: -3936579390152103834
+    second: HeroSuccess_8
+  - first:
+      213: 2355864662800612844
+    second: HeroSuccess_9
+  - first:
+      213: -7233607835549154709
+    second: HeroSuccess_10
+  - first:
+      213: -5207248849020799640
+    second: HeroSuccess_11
+  - first:
+      213: 2733104572767297619
+    second: HeroSuccess_12
+  - first:
+      213: 2624715948687439231
+    second: HeroSuccess_13
+  - first:
+      213: 1741131891873876390
+    second: HeroSuccess_14
+  - first:
+      213: 5947343504772593782
+    second: HeroSuccess_15
+  - first:
+      213: 3043339118274390993
+    second: HeroSuccess_16
+  - first:
+      213: 804087991400116188
+    second: HeroSuccess_17
+  - first:
+      213: -1398525271152486456
+    second: HeroSuccess_18
+  - first:
+      213: 4702441906022895480
+    second: HeroSuccess_19
+  - first:
+      213: 4542608158828643641
+    second: HeroSuccess_20
+  - first:
+      213: -131780261213024083
+    second: HeroSuccess_21
+  - first:
+      213: -7982410648975454219
+    second: HeroSuccess_22
+  - first:
+      213: 6874795669164919670
+    second: HeroSuccess_23
+  - first:
+      213: 374898551854306638
+    second: HeroSuccess_24
+  - first:
+      213: 5247760900566372887
+    second: HeroSuccess_25
+  - first:
+      213: 8464251996911717409
+    second: HeroSuccess_26
+  - first:
+      213: -3802885885075562531
+    second: HeroSuccess_27
+  - first:
+      213: -1700360499493399023
+    second: HeroSuccess_28
+  - first:
+      213: -8843527870441963423
+    second: HeroSuccess_29
+  - first:
+      213: -7983381229023947463
+    second: HeroSuccess_30
+  - first:
+      213: -2481498793449417420
+    second: HeroSuccess_31
+  - first:
+      213: -6298358989630150484
+    second: HeroSuccess_32
+  - first:
+      213: -847177213177799003
+    second: HeroSuccess_33
+  - first:
+      213: -9054047216315900782
+    second: HeroSuccess_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeroSuccess_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 83
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d194d92da38dcd8a0800000000000000
+      internalID: -6278906033308088035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_1
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 0
+        width: 83
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93557a4e20999f700800000000000000
+      internalID: 574658665171604793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 0
+        width: 83
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4c7d8949f4ca2b0800000000000000
+      internalID: -5571991139326114635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_3
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 0
+        width: 83
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e62932867b7c9f0800000000000000
+      internalID: -448187979998794093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_4
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 0
+        width: 83
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8418bf4a6a5a2cfe0800000000000000
+      internalID: -1170190818011807416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_5
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f020d1098c656c0800000000000000
+      internalID: -4154913084915183762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_6
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6619c69aa9da220800000000000000
+      internalID: 2498823420722112228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_7
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f93b5bf46f8978190800000000000000
+      internalID: -7960225632687377505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_8
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6682cdbc6e57e59c0800000000000000
+      internalID: -3936579390152103834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_9
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced302dcd66b1b020800000000000000
+      internalID: 2355864662800612844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_10
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b624c95bfff0d9b90800000000000000
+      internalID: -7233607835549154709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_11
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865bd01d2c22cb7b0800000000000000
+      internalID: -5207248849020799640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_12
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3506ac9d020fde520800000000000000
+      internalID: 2733104572767297619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_13
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7531ddbf3ddc6420800000000000000
+      internalID: 2624715948687439231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_14
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a90f321b3eb92810800000000000000
+      internalID: 1741131891873876390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_15
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678723f3865398250800000000000000
+      internalID: 5947343504772593782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_16
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbabc3cdcc1c3a20800000000000000
+      internalID: 3043339118274390993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_17
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 0
+        width: 84
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfaf8794c1b82b00800000000000000
+      internalID: 804087991400116188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_18
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 0
+        width: 89
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c79c83fca0779ce0800000000000000
+      internalID: -1398525271152486456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_19
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 0
+        width: 82
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fc769bffd624140800000000000000
+      internalID: 4702441906022895480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_20
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 0
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935c5cc7d069a0f30800000000000000
+      internalID: 4542608158828643641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_21
+      rect:
+        serializedVersion: 2
+        x: 2102
+        y: 0
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da05df5fc82db2ef0800000000000000
+      internalID: -131780261213024083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_22
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 0
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffc580bec7c83190800000000000000
+      internalID: -7982410648975454219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_23
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 0
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b08f3ac3e286f50800000000000000
+      internalID: 6874795669164919670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_24
+      rect:
+        serializedVersion: 2
+        x: 2403
+        y: 0
+        width: 86
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4595122f38e33500800000000000000
+      internalID: 374898551854306638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_25
+      rect:
+        serializedVersion: 2
+        x: 2503
+        y: 0
+        width: 86
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71251783cbac3d840800000000000000
+      internalID: 5247760900566372887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_26
+      rect:
+        serializedVersion: 2
+        x: 2603
+        y: 0
+        width: 86
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c405d7850177570800000000000000
+      internalID: 8464251996911717409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_27
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 0
+        width: 86
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf59b2af6f693bc0800000000000000
+      internalID: -3802885885075562531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_28
+      rect:
+        serializedVersion: 2
+        x: 2802
+        y: 0
+        width: 86
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1161795722b1768e0800000000000000
+      internalID: -1700360499493399023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_29
+      rect:
+        serializedVersion: 2
+        x: 2903
+        y: 0
+        width: 86
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1604a01c14a754580800000000000000
+      internalID: -8843527870441963423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_30
+      rect:
+        serializedVersion: 2
+        x: 3003
+        y: 0
+        width: 86
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9359189e115553190800000000000000
+      internalID: -7983381229023947463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_31
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 0
+        width: 86
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43513e1bef1ff8dd0800000000000000
+      internalID: -2481498793449417420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_32
+      rect:
+        serializedVersion: 2
+        x: 3203
+        y: 0
+        width: 86
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8e43b7edbb798a0800000000000000
+      internalID: -6298358989630150484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_33
+      rect:
+        serializedVersion: 2
+        x: 3303
+        y: 0
+        width: 86
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae5bba20d83e34f0800000000000000
+      internalID: -847177213177799003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeroSuccess_34
+      rect:
+        serializedVersion: 2
+        x: 3403
+        y: 0
+        width: 86
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c50e3f600995280800000000000000
+      internalID: -9054047216315900782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HeroSuccess_0: -6278906033308088035
+      HeroSuccess_1: 574658665171604793
+      HeroSuccess_10: -7233607835549154709
+      HeroSuccess_11: -5207248849020799640
+      HeroSuccess_12: 2733104572767297619
+      HeroSuccess_13: 2624715948687439231
+      HeroSuccess_14: 1741131891873876390
+      HeroSuccess_15: 5947343504772593782
+      HeroSuccess_16: 3043339118274390993
+      HeroSuccess_17: 804087991400116188
+      HeroSuccess_18: -1398525271152486456
+      HeroSuccess_19: 4702441906022895480
+      HeroSuccess_2: -5571991139326114635
+      HeroSuccess_20: 4542608158828643641
+      HeroSuccess_21: -131780261213024083
+      HeroSuccess_22: -7982410648975454219
+      HeroSuccess_23: 6874795669164919670
+      HeroSuccess_24: 374898551854306638
+      HeroSuccess_25: 5247760900566372887
+      HeroSuccess_26: 8464251996911717409
+      HeroSuccess_27: -3802885885075562531
+      HeroSuccess_28: -1700360499493399023
+      HeroSuccess_29: -8843527870441963423
+      HeroSuccess_3: -448187979998794093
+      HeroSuccess_30: -7983381229023947463
+      HeroSuccess_31: -2481498793449417420
+      HeroSuccess_32: -6298358989630150484
+      HeroSuccess_33: -847177213177799003
+      HeroSuccess_34: -9054047216315900782
+      HeroSuccess_4: -1170190818011807416
+      HeroSuccess_5: -4154913084915183762
+      HeroSuccess_6: 2498823420722112228
+      HeroSuccess_7: -7960225632687377505
+      HeroSuccess_8: -3936579390152103834
+      HeroSuccess_9: 2355864662800612844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

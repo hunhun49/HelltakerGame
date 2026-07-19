@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: 80d418be89f80ec4c9ee8d9227a7239a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5193108917473086936
+    second: TrapBurrow_0
+  - first:
+      213: -3944253254322242016
+    second: TrapBurrow_1
+  - first:
+      213: -519366696631850968
+    second: TrapBurrow_2
+  - first:
+      213: 415820679112276661
+    second: TrapBurrow_3
+  - first:
+      213: 6944165396417853956
+    second: TrapBurrow_4
+  - first:
+      213: -4212160589801526462
+    second: TrapBurrow_5
+  - first:
+      213: -6175148339395803464
+    second: TrapBurrow_6
+  - first:
+      213: -8432563463335592170
+    second: TrapBurrow_7
+  - first:
+      213: -8900396746708535129
+    second: TrapBurrow_8
+  - first:
+      213: 3127058336903901103
+    second: TrapBurrow_9
+  - first:
+      213: -2441080537257319562
+    second: TrapBurrow_10
+  - first:
+      213: -7771154510609898228
+    second: TrapBurrow_11
+  - first:
+      213: -3934195033449095446
+    second: TrapBurrow_12
+  - first:
+      213: 2309237185382829919
+    second: TrapBurrow_13
+  - first:
+      213: -8773766333360232044
+    second: TrapBurrow_14
+  - first:
+      213: -201866459192305025
+    second: TrapBurrow_15
+  - first:
+      213: -7394275761405178553
+    second: TrapBurrow_16
+  - first:
+      213: -162335987219225194
+    second: TrapBurrow_17
+  - first:
+      213: -5001163245029095963
+    second: TrapBurrow_18
+  - first:
+      213: 7387105085946371774
+    second: TrapBurrow_19
+  - first:
+      213: 5291601999595924513
+    second: TrapBurrow_20
+  - first:
+      213: -7070347238155887481
+    second: TrapBurrow_21
+  - first:
+      213: 8081664728607459494
+    second: TrapBurrow_22
+  - first:
+      213: 1297143619833229638
+    second: TrapBurrow_23
+  - first:
+      213: 7144272762621338907
+    second: TrapBurrow_24
+  - first:
+      213: 8823797208229124534
+    second: TrapBurrow_25
+  - first:
+      213: 3186552926382881450
+    second: TrapBurrow_26
+  - first:
+      213: 5399726271395774548
+    second: TrapBurrow_27
+  - first:
+      213: -886759678764968830
+    second: TrapBurrow_28
+  - first:
+      213: -9033868262450298476
+    second: TrapBurrow_29
+  - first:
+      213: -3815633823496092203
+    second: TrapBurrow_30
+  - first:
+      213: 9161632062828593188
+    second: TrapBurrow_31
+  - first:
+      213: -4338310999396560014
+    second: TrapBurrow_32
+  - first:
+      213: 8385041261252104187
+    second: TrapBurrow_33
+  - first:
+      213: 3915803758037834956
+    second: TrapBurrow_34
+  - first:
+      213: -8621339219603119709
+    second: TrapBurrow_35
+  - first:
+      213: -4791816208273978059
+    second: TrapBurrow_36
+  - first:
+      213: 9094243075605697827
+    second: TrapBurrow_37
+  - first:
+      213: -542709804144335404
+    second: TrapBurrow_38
+  - first:
+      213: 102474937338029871
+    second: TrapBurrow_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TrapBurrow_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 59
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd85e1db01a11840800000000000000
+      internalID: 5193108917473086936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_1
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 69
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02eb1ff00923349c0800000000000000
+      internalID: -3944253254322242016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_2
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 69
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828271bbdb6dac8f0800000000000000
+      internalID: -519366696631850968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 59
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5babfbc54ba45c500800000000000000
+      internalID: 415820679112276661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_4
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 59
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40abb03e2a1ae5060800000000000000
+      internalID: 6944165396417853956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_5
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 69
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24beaf3b2466b85c0800000000000000
+      internalID: -4212160589801526462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_6
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 69
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b648fa7d477d4aa0800000000000000
+      internalID: -6175148339395803464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_7
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 59
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fb1fd253489fa80800000000000000
+      internalID: -8432563463335592170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_8
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 59
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a83560b0507b7480800000000000000
+      internalID: -8900396746708535129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_9
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 69
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafa4135dfa856b20800000000000000
+      internalID: 3127058336903901103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_10
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 69
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67368ac4f2a8f1ed0800000000000000
+      internalID: -2441080537257319562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_11
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 59
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c052c6c5520572490800000000000000
+      internalID: -7771154510609898228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_12
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 59
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee192a167ee669c0800000000000000
+      internalID: -3934195033449095446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_13
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 69
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fcdd83cfe0c0020800000000000000
+      internalID: 2309237185382829919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_14
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 69
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49928c551025d3680800000000000000
+      internalID: -8773766333360232044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_15
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 59
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ad6cf5683d23df0800000000000000
+      internalID: -201866459192305025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_16
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 59
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74dc92e1f51426990800000000000000
+      internalID: -7394275761405178553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_17
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 69
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695298b97444fbdf0800000000000000
+      internalID: -162335987219225194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_18
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 69
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e50d44a68c489ab0800000000000000
+      internalID: -5001163245029095963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_19
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 59
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe9056efe4448660800000000000000
+      internalID: 7387105085946371774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_20
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 15
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c69a68bfb8f6940800000000000000
+      internalID: 5291601999595924513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_21
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 6
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cdd0fa5a411ed90800000000000000
+      internalID: -7070347238155887481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_22
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 6
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8837e8047d72070800000000000000
+      internalID: 8081664728607459494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_23
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 15
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641f2daef31600210800000000000000
+      internalID: 1297143619833229638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_24
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 15
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b152b82c93e852360800000000000000
+      internalID: 7144272762621338907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_25
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 6
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b994967fcc647a70800000000000000
+      internalID: 8823797208229124534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_26
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 6
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa7803e009e83c20800000000000000
+      internalID: 3186552926382881450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_27
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 15
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450c3e25f6eafea40800000000000000
+      internalID: 5399726271395774548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_28
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 15
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284131a35c891b3f0800000000000000
+      internalID: -886759678764968830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_29
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 6
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49189f4cda041a280800000000000000
+      internalID: -9033868262450298476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_30
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 6
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5cc8de0452c0bc0800000000000000
+      internalID: -3815633823496092203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_31
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 15
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4204abb12d7a42f70800000000000000
+      internalID: 9161632062828593188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_32
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 15
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2735cc3a1293bc3c0800000000000000
+      internalID: -4338310999396560014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_33
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 6
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffccebe996ad5470800000000000000
+      internalID: 8385041261252104187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_34
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 6
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc1cf765cab75630800000000000000
+      internalID: 3915803758037834956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_35
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 15
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1a96758a9da5880800000000000000
+      internalID: -8621339219603119709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_36
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 15
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dced4fb8c008db0800000000000000
+      internalID: -4791816208273978059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_37
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 15
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3259886d4ed353e70800000000000000
+      internalID: 9094243075605697827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_38
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 6
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5eadbfe48e778f0800000000000000
+      internalID: -542709804144335404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapBurrow_39
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 6
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27e96e99601c6100800000000000000
+      internalID: 102474937338029871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TrapBurrow_0: 5193108917473086936
+      TrapBurrow_1: -3944253254322242016
+      TrapBurrow_10: -2441080537257319562
+      TrapBurrow_11: -7771154510609898228
+      TrapBurrow_12: -3934195033449095446
+      TrapBurrow_13: 2309237185382829919
+      TrapBurrow_14: -8773766333360232044
+      TrapBurrow_15: -201866459192305025
+      TrapBurrow_16: -7394275761405178553
+      TrapBurrow_17: -162335987219225194
+      TrapBurrow_18: -5001163245029095963
+      TrapBurrow_19: 7387105085946371774
+      TrapBurrow_2: -519366696631850968
+      TrapBurrow_20: 5291601999595924513
+      TrapBurrow_21: -7070347238155887481
+      TrapBurrow_22: 8081664728607459494
+      TrapBurrow_23: 1297143619833229638
+      TrapBurrow_24: 7144272762621338907
+      TrapBurrow_25: 8823797208229124534
+      TrapBurrow_26: 3186552926382881450
+      TrapBurrow_27: 5399726271395774548
+      TrapBurrow_28: -886759678764968830
+      TrapBurrow_29: -9033868262450298476
+      TrapBurrow_3: 415820679112276661
+      TrapBurrow_30: -3815633823496092203
+      TrapBurrow_31: 9161632062828593188
+      TrapBurrow_32: -4338310999396560014
+      TrapBurrow_33: 8385041261252104187
+      TrapBurrow_34: 3915803758037834956
+      TrapBurrow_35: -8621339219603119709
+      TrapBurrow_36: -4791816208273978059
+      TrapBurrow_37: 9094243075605697827
+      TrapBurrow_38: -542709804144335404
+      TrapBurrow_39: 102474937338029871
+      TrapBurrow_4: 6944165396417853956
+      TrapBurrow_5: -4212160589801526462
+      TrapBurrow_6: -6175148339395803464
+      TrapBurrow_7: -8432563463335592170
+      TrapBurrow_8: -8900396746708535129
+      TrapBurrow_9: 3127058336903901103
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

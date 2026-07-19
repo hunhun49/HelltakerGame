@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: b46839f77738faf478dbefc5543d8df3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2021269738678280561
+    second: bloodEffect2_0
+  - first:
+      213: 5071564970785487737
+    second: bloodEffect2_1
+  - first:
+      213: -6815121391242045531
+    second: bloodEffect2_2
+  - first:
+      213: 3492614004759271821
+    second: bloodEffect2_3
+  - first:
+      213: 8842401788821017297
+    second: bloodEffect2_4
+  - first:
+      213: 3918047440792170778
+    second: bloodEffect2_5
+  - first:
+      213: 4842257274050120504
+    second: bloodEffect2_6
+  - first:
+      213: -4338312760099256189
+    second: bloodEffect2_7
+  - first:
+      213: 4866222977590802466
+    second: bloodEffect2_8
+  - first:
+      213: 7592746992827195606
+    second: bloodEffect2_9
+  - first:
+      213: -8375729860571651292
+    second: bloodEffect2_10
+  - first:
+      213: 7937034857967568937
+    second: bloodEffect2_11
+  - first:
+      213: -6471826993432825336
+    second: bloodEffect2_12
+  - first:
+      213: 6695791725990318695
+    second: bloodEffect2_13
+  - first:
+      213: 27368548793491697
+    second: bloodEffect2_14
+  - first:
+      213: -5618180430584898809
+    second: bloodEffect2_15
+  - first:
+      213: -6094408360430628159
+    second: bloodEffect2_16
+  - first:
+      213: -5972580770081656213
+    second: bloodEffect2_17
+  - first:
+      213: -5175062932668782495
+    second: bloodEffect2_18
+  - first:
+      213: 6876137265069742354
+    second: bloodEffect2_19
+  - first:
+      213: -9215535664498142799
+    second: bloodEffect2_20
+  - first:
+      213: -5809834528752700939
+    second: bloodEffect2_21
+  - first:
+      213: -3401564819156310572
+    second: bloodEffect2_22
+  - first:
+      213: 2705699812641803066
+    second: bloodEffect2_23
+  - first:
+      213: -6949521283108933041
+    second: bloodEffect2_24
+  - first:
+      213: -5747263307518736459
+    second: bloodEffect2_25
+  - first:
+      213: 3168569698670845557
+    second: bloodEffect2_26
+  - first:
+      213: -5933651896507983852
+    second: bloodEffect2_27
+  - first:
+      213: -6733652994869347865
+    second: bloodEffect2_28
+  - first:
+      213: -4087136141146980647
+    second: bloodEffect2_29
+  - first:
+      213: -5977422503619724321
+    second: bloodEffect2_30
+  - first:
+      213: 6145193677843036192
+    second: bloodEffect2_31
+  - first:
+      213: 2581159797378330062
+    second: bloodEffect2_32
+  - first:
+      213: 6254016902223595384
+    second: bloodEffect2_33
+  - first:
+      213: 3724549553347163140
+    second: bloodEffect2_34
+  - first:
+      213: -3703001474064599724
+    second: bloodEffect2_35
+  - first:
+      213: 7046501707265371218
+    second: bloodEffect2_36
+  - first:
+      213: 8059753460441043745
+    second: bloodEffect2_37
+  - first:
+      213: 4656139044983901636
+    second: bloodEffect2_38
+  - first:
+      213: 7739336733108202730
+    second: bloodEffect2_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bloodEffect2_0
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 54
+        width: 87
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e95deb1e103f3e0800000000000000
+      internalID: -2021269738678280561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_1
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 46
+        width: 127
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bbbfa7871d16640800000000000000
+      internalID: 5071564970785487737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_2
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 142
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a71ad5e333db61a0800000000000000
+      internalID: -6815121391242045531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_3
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 44
+        width: 163
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d891b33cee1487030800000000000000
+      internalID: 3492614004759271821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_4
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 77
+        width: 96
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d294ffe39586ba70800000000000000
+      internalID: 8842401788821017297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_5
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 133
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11bb818363bf5630800000000000000
+      internalID: 3918047440792170778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_6
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 135
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b0fcad557233340800000000000000
+      internalID: 4842257274050120504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 129
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3884db1b7873bc3c0800000000000000
+      internalID: -4338312760099256189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_8
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 94
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228b429040c488340800000000000000
+      internalID: 4866222977590802466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_9
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 126
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d061e0792bde5960800000000000000
+      internalID: 7592746992827195606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_10
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 132
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423aefd711e63cb80800000000000000
+      internalID: -8375729860571651292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_11
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 113
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928cc0fa623062e60800000000000000
+      internalID: 7937034857967568937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_12
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 122
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802f6a083a37f26a0800000000000000
+      internalID: -6471826993432825336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_13
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 115
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76217a5591b3cec50800000000000000
+      internalID: 6695791725990318695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_14
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 107
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0aad4dc8b316000800000000000000
+      internalID: 27368548793491697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_15
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 113
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b9fee2aa63802b0800000000000000
+      internalID: -5618180430584898809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_16
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 114
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c29c50c2ef4c6ba0800000000000000
+      internalID: -6094408360430628159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_17
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 56
+        width: 98
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6234f60f612d1da0800000000000000
+      internalID: -5972580770081656213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_18
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 72
+        width: 59
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1686cff6eab7e28b0800000000000000
+      internalID: -5175062932668782495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_19
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 96
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219de474962fc6f50800000000000000
+      internalID: 6876137265069742354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_20
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 102
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b115ae9327db1080800000000000000
+      internalID: -9215535664498142799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_21
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 105
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f175e527425f5fa0800000000000000
+      internalID: -5809834528752700939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_22
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 102
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5e8b9b1d63bc0d0800000000000000
+      internalID: -3401564819156310572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_23
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 94
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b0b59e4a39c8520800000000000000
+      internalID: 2705699812641803066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_24
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 88
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42764196375e8f90800000000000000
+      internalID: -6949521283108933041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_25
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 78
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b785bcd87e9d30b0800000000000000
+      internalID: -5747263307518736459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_26
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 89
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e97576a5509fb20800000000000000
+      internalID: 3168569698670845557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_27
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 86
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41891d7b90f67ada0800000000000000
+      internalID: -5933651896507983852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_28
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 76
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9311017424d82a0800000000000000
+      internalID: -6733652994869347865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_29
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 79
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9def54e85539747c0800000000000000
+      internalID: -4087136141146980647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_30
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 84
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbf15717edeb0da0800000000000000
+      internalID: -5977422503619724321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_31
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 85
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0287fc3671d184550800000000000000
+      internalID: 6145193677843036192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_32
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 62
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd214ff82f12d320800000000000000
+      internalID: 2581159797378330062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_33
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 49
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8778354cc3bbac650800000000000000
+      internalID: 6254016902223595384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_34
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 64
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404f893d51240b330800000000000000
+      internalID: 3724549553347163140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_35
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 72
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455b1a757cb4c9cc0800000000000000
+      internalID: -3703001474064599724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_36
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 54
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c6cb208f33ac160800000000000000
+      internalID: 7046501707265371218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_37
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 61
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12350d2e11ff9df60800000000000000
+      internalID: 8059753460441043745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_38
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 51
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd8719cacded9040800000000000000
+      internalID: 4656139044983901636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bloodEffect2_39
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 58
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeceb0601c5a76b60800000000000000
+      internalID: 7739336733108202730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bloodEffect2_0: -2021269738678280561
+      bloodEffect2_1: 5071564970785487737
+      bloodEffect2_10: -8375729860571651292
+      bloodEffect2_11: 7937034857967568937
+      bloodEffect2_12: -6471826993432825336
+      bloodEffect2_13: 6695791725990318695
+      bloodEffect2_14: 27368548793491697
+      bloodEffect2_15: -5618180430584898809
+      bloodEffect2_16: -6094408360430628159
+      bloodEffect2_17: -5972580770081656213
+      bloodEffect2_18: -5175062932668782495
+      bloodEffect2_19: 6876137265069742354
+      bloodEffect2_2: -6815121391242045531
+      bloodEffect2_20: -9215535664498142799
+      bloodEffect2_21: -5809834528752700939
+      bloodEffect2_22: -3401564819156310572
+      bloodEffect2_23: 2705699812641803066
+      bloodEffect2_24: -6949521283108933041
+      bloodEffect2_25: -5747263307518736459
+      bloodEffect2_26: 3168569698670845557
+      bloodEffect2_27: -5933651896507983852
+      bloodEffect2_28: -6733652994869347865
+      bloodEffect2_29: -4087136141146980647
+      bloodEffect2_3: 3492614004759271821
+      bloodEffect2_30: -5977422503619724321
+      bloodEffect2_31: 6145193677843036192
+      bloodEffect2_32: 2581159797378330062
+      bloodEffect2_33: 6254016902223595384
+      bloodEffect2_34: 3724549553347163140
+      bloodEffect2_35: -3703001474064599724
+      bloodEffect2_36: 7046501707265371218
+      bloodEffect2_37: 8059753460441043745
+      bloodEffect2_38: 4656139044983901636
+      bloodEffect2_39: 7739336733108202730
+      bloodEffect2_4: 8842401788821017297
+      bloodEffect2_5: 3918047440792170778
+      bloodEffect2_6: 4842257274050120504
+      bloodEffect2_7: -4338312760099256189
+      bloodEffect2_8: 4866222977590802466
+      bloodEffect2_9: 7592746992827195606
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

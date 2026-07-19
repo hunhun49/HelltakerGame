@@ -1,0 +1,1911 @@
+fileFormatVersion: 2
+guid: 539cd8f4e4e0bb841a6f122fe6bd4c50
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 232965447729653039
+    second: lovePlosion_0
+  - first:
+      213: -6111773029607938375
+    second: lovePlosion_1
+  - first:
+      213: -668246603411528366
+    second: lovePlosion_2
+  - first:
+      213: -6046928656722527074
+    second: lovePlosion_3
+  - first:
+      213: -8946220730400325582
+    second: lovePlosion_4
+  - first:
+      213: -7617958766133975707
+    second: lovePlosion_5
+  - first:
+      213: 3900541978293749817
+    second: lovePlosion_6
+  - first:
+      213: 128438131618435455
+    second: lovePlosion_7
+  - first:
+      213: 5439823624087296847
+    second: lovePlosion_8
+  - first:
+      213: 282012281307176987
+    second: lovePlosion_9
+  - first:
+      213: 6618785650670011562
+    second: lovePlosion_10
+  - first:
+      213: -8108169868055309841
+    second: lovePlosion_11
+  - first:
+      213: 1889857726568792401
+    second: lovePlosion_12
+  - first:
+      213: 9029394945893784012
+    second: lovePlosion_13
+  - first:
+      213: -7584353267392592589
+    second: lovePlosion_14
+  - first:
+      213: -5355784122360177448
+    second: lovePlosion_15
+  - first:
+      213: 2511725279202799908
+    second: lovePlosion_16
+  - first:
+      213: 3512540394163310921
+    second: lovePlosion_17
+  - first:
+      213: -2492826101100507524
+    second: lovePlosion_18
+  - first:
+      213: -3502706358991826917
+    second: lovePlosion_19
+  - first:
+      213: -2030916102077399426
+    second: lovePlosion_20
+  - first:
+      213: -139703102707206060
+    second: lovePlosion_21
+  - first:
+      213: 2610006942247913893
+    second: lovePlosion_22
+  - first:
+      213: 9028098040888737000
+    second: lovePlosion_23
+  - first:
+      213: 4991630396726374592
+    second: lovePlosion_24
+  - first:
+      213: -4639470177605232223
+    second: lovePlosion_25
+  - first:
+      213: -2276434513500841678
+    second: lovePlosion_26
+  - first:
+      213: 7166294462755167114
+    second: lovePlosion_27
+  - first:
+      213: -8589747840410482099
+    second: lovePlosion_28
+  - first:
+      213: 5049769792940527229
+    second: lovePlosion_29
+  - first:
+      213: 7625530569343228605
+    second: lovePlosion_30
+  - first:
+      213: 4190753753281464281
+    second: lovePlosion_31
+  - first:
+      213: -1823366929996863335
+    second: lovePlosion_32
+  - first:
+      213: -3869712457380261933
+    second: lovePlosion_33
+  - first:
+      213: -1944362569822821776
+    second: lovePlosion_34
+  - first:
+      213: -9212566284960297405
+    second: lovePlosion_35
+  - first:
+      213: -4499068551178980105
+    second: lovePlosion_36
+  - first:
+      213: -773423113476145175
+    second: lovePlosion_37
+  - first:
+      213: 6359139049453243950
+    second: lovePlosion_38
+  - first:
+      213: -9095492153337854035
+    second: lovePlosion_39
+  - first:
+      213: 1692077983844950141
+    second: lovePlosion_40
+  - first:
+      213: -4774400017058878121
+    second: lovePlosion_41
+  - first:
+      213: 8614375068267952907
+    second: lovePlosion_42
+  - first:
+      213: 1032311412028600738
+    second: lovePlosion_43
+  - first:
+      213: -2895238398799019748
+    second: lovePlosion_44
+  - first:
+      213: 400649952440021004
+    second: lovePlosion_45
+  - first:
+      213: 5273802228937225284
+    second: lovePlosion_46
+  - first:
+      213: 2683336808978111452
+    second: lovePlosion_47
+  - first:
+      213: -8455271345697475595
+    second: lovePlosion_48
+  - first:
+      213: 8467029928394222491
+    second: lovePlosion_49
+  - first:
+      213: 4385080618529818321
+    second: lovePlosion_50
+  - first:
+      213: -8513945147309140983
+    second: lovePlosion_51
+  - first:
+      213: 1349963907584009488
+    second: lovePlosion_52
+  - first:
+      213: 8630298652683321269
+    second: lovePlosion_53
+  - first:
+      213: 5104427809105584246
+    second: lovePlosion_54
+  - first:
+      213: -2945694842781179912
+    second: lovePlosion_55
+  - first:
+      213: 307504478177432831
+    second: lovePlosion_56
+  - first:
+      213: 6508021460481557765
+    second: lovePlosion_57
+  - first:
+      213: -8445179509226669155
+    second: lovePlosion_58
+  - first:
+      213: 4276694298407009118
+    second: lovePlosion_59
+  - first:
+      213: 2618817147502108070
+    second: lovePlosion_60
+  - first:
+      213: -5772194751070963659
+    second: lovePlosion_61
+  - first:
+      213: 3687970152343326193
+    second: lovePlosion_62
+  - first:
+      213: -4654989057217517836
+    second: lovePlosion_63
+  - first:
+      213: 2533945121014242037
+    second: lovePlosion_64
+  - first:
+      213: -7837356290364419121
+    second: lovePlosion_65
+  - first:
+      213: -2469562042757859705
+    second: lovePlosion_66
+  - first:
+      213: -1113061773277506848
+    second: lovePlosion_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lovePlosion_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 61
+        width: 209
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25add427d8ab3300800000000000000
+      internalID: 232965447729653039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_1
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 139
+        width: 126
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6e766afce9e2ba0800000000000000
+      internalID: -6111773029607938375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_2
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 123
+        width: 129
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2556b453149e9b6f0800000000000000
+      internalID: -668246603411528366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_3
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 155
+        width: 127
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c7ce9bc6ef41ca0800000000000000
+      internalID: -6046928656722527074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_4
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 133
+        width: 121
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230c04215a3a8d380800000000000000
+      internalID: -8946220730400325582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_5
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 158
+        width: 127
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565e2072dd2974690800000000000000
+      internalID: -7617958766133975707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_6
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 136
+        width: 121
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938c2b76342812630800000000000000
+      internalID: 3900541978293749817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_7
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 159
+        width: 127
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f715bbadccd48c100800000000000000
+      internalID: 128438131618435455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_8
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 134
+        width: 122
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b5082c3c22e7b40800000000000000
+      internalID: 5439823624087296847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_9
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 160
+        width: 127
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10ac99fca8e9e300800000000000000
+      internalID: 282012281307176987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_10
+      rect:
+        serializedVersion: 2
+        x: 1853
+        y: 135
+        width: 122
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa483a04b76aadb50800000000000000
+      internalID: 6618785650670011562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_11
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 160
+        width: 127
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe19904c67ef97f80800000000000000
+      internalID: -8108169868055309841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_12
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 135
+        width: 122
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1510924e69f1a3a10800000000000000
+      internalID: 1889857726568792401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_13
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 160
+        width: 129
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9d4be0ddade4d70800000000000000
+      internalID: 9029394945893784012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_14
+      rect:
+        serializedVersion: 2
+        x: 2514
+        y: 136
+        width: 122
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335cdfd03e6feb690800000000000000
+      internalID: -7584353267392592589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_15
+      rect:
+        serializedVersion: 2
+        x: 2668
+        y: 160
+        width: 129
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc5b0587be6ca5b0800000000000000
+      internalID: -5355784122360177448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_16
+      rect:
+        serializedVersion: 2
+        x: 2844
+        y: 136
+        width: 122
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421704075d07bd220800000000000000
+      internalID: 2511725279202799908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_17
+      rect:
+        serializedVersion: 2
+        x: 2997
+        y: 160
+        width: 130
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9419055d0ec0fb030800000000000000
+      internalID: 3512540394163310921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_18
+      rect:
+        serializedVersion: 2
+        x: 3174
+        y: 134
+        width: 122
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e051d5ed3b76dd0800000000000000
+      internalID: -2492826101100507524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_19
+      rect:
+        serializedVersion: 2
+        x: 3327
+        y: 160
+        width: 130
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b105ac7ef13e36fc0800000000000000
+      internalID: -3502706358991826917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_20
+      rect:
+        serializedVersion: 2
+        x: 3504
+        y: 134
+        width: 122
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e3e0fb09cb0d3e0800000000000000
+      internalID: -2030916102077399426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_21
+      rect:
+        serializedVersion: 2
+        x: 3657
+        y: 160
+        width: 130
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458fd1da4ccaf0ef0800000000000000
+      internalID: -139703102707206060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_22
+      rect:
+        serializedVersion: 2
+        x: 3834
+        y: 134
+        width: 122
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a98dfd4c7b983420800000000000000
+      internalID: 2610006942247913893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_23
+      rect:
+        serializedVersion: 2
+        x: 3986
+        y: 161
+        width: 128
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecb294d55f3a4d70800000000000000
+      internalID: 9028098040888737000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_24
+      rect:
+        serializedVersion: 2
+        x: 4164
+        y: 135
+        width: 122
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0fae62665d54540800000000000000
+      internalID: 4991630396726374592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_25
+      rect:
+        serializedVersion: 2
+        x: 4323
+        y: 205
+        width: 67
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a952d5547a4d9fb0800000000000000
+      internalID: -4639470177605232223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_26
+      rect:
+        serializedVersion: 2
+        x: 4412
+        y: 239
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239d75cfeda7860e0800000000000000
+      internalID: -2276434513500841678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_27
+      rect:
+        serializedVersion: 2
+        x: 4506
+        y: 231
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bde5068dac37360800000000000000
+      internalID: 7166294462755167114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_28
+      rect:
+        serializedVersion: 2
+        x: 4549
+        y: 196
+        width: 35
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a872e79d51bc880800000000000000
+      internalID: -8589747840410482099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_29
+      rect:
+        serializedVersion: 2
+        x: 4656
+        y: 242
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ec7b13fd2641640800000000000000
+      internalID: 5049769792940527229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_30
+      rect:
+        serializedVersion: 2
+        x: 4747
+        y: 245
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbad599a6a353d960800000000000000
+      internalID: 7625530569343228605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_31
+      rect:
+        serializedVersion: 2
+        x: 4840
+        y: 235
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d70a75c55c882a30800000000000000
+      internalID: 4190753753281464281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_32
+      rect:
+        serializedVersion: 2
+        x: 4884
+        y: 202
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998a752107912b6e0800000000000000
+      internalID: -1823366929996863335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_33
+      rect:
+        serializedVersion: 2
+        x: 4383
+        y: 208
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df02fac5050c4ac0800000000000000
+      internalID: -3869712457380261933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_34
+      rect:
+        serializedVersion: 2
+        x: 4660
+        y: 213
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072252f5b8c3405e0800000000000000
+      internalID: -1944362569822821776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_35
+      rect:
+        serializedVersion: 2
+        x: 4716
+        y: 213
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e833b26c3662080800000000000000
+      internalID: -9212566284960297405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_36
+      rect:
+        serializedVersion: 2
+        x: 4337
+        y: 170
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f478d26df81091c0800000000000000
+      internalID: -4499068551178980105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_37
+      rect:
+        serializedVersion: 2
+        x: 4364
+        y: 181
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef7d2ca6cf3445f0800000000000000
+      internalID: -773423113476145175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_38
+      rect:
+        serializedVersion: 2
+        x: 4586
+        y: 147
+        width: 24
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ec9f7f543304850800000000000000
+      internalID: 6359139049453243950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_39
+      rect:
+        serializedVersion: 2
+        x: 4668
+        y: 175
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7c1f6931256c180800000000000000
+      internalID: -9095492153337854035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_40
+      rect:
+        serializedVersion: 2
+        x: 4696
+        y: 185
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70665716f77b7710800000000000000
+      internalID: 1692077983844950141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_41
+      rect:
+        serializedVersion: 2
+        x: 4919
+        y: 153
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d2697fa7cedbdb0800000000000000
+      internalID: -4774400017058878121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_42
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 21
+        width: 207
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bb712db786c8770800000000000000
+      internalID: 8614375068267952907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_43
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 7
+        width: 233
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1fb8382c1835e00800000000000000
+      internalID: 1032311412028600738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_44
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 4
+        width: 237
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c118383140c02d7d0800000000000000
+      internalID: -2895238398799019748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_45
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 2
+        width: 240
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00f67e42056f8500800000000000000
+      internalID: 400649952440021004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_46
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 2
+        width: 240
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44477777f2f403940800000000000000
+      internalID: 5273802228937225284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_47
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 2
+        width: 240
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdbdedf5c902d3520800000000000000
+      internalID: 2683336808978111452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_48
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 1
+        width: 241
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3b9205287d8aa80800000000000000
+      internalID: -8455271345697475595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_49
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 1
+        width: 241
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9be9801cdee08570800000000000000
+      internalID: 8467029928394222491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_50
+      rect:
+        serializedVersion: 2
+        x: 2974
+        y: 1
+        width: 241
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d68be2e69feadc30800000000000000
+      internalID: 4385080618529818321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_51
+      rect:
+        serializedVersion: 2
+        x: 3304
+        y: 1
+        width: 241
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9045a715ff368d980800000000000000
+      internalID: -8513945147309140983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_52
+      rect:
+        serializedVersion: 2
+        x: 3634
+        y: 1
+        width: 241
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015a42385090cb210800000000000000
+      internalID: 1349963907584009488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_53
+      rect:
+        serializedVersion: 2
+        x: 3964
+        y: 1
+        width: 241
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfb8ba36eaf4c770800000000000000
+      internalID: 8630298652683321269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_54
+      rect:
+        serializedVersion: 2
+        x: 4300
+        y: 45
+        width: 78
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6702d574c0296d640800000000000000
+      internalID: 5104427809105584246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_55
+      rect:
+        serializedVersion: 2
+        x: 4505
+        y: 101
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ffd35fb52ace17d0800000000000000
+      internalID: -2945694842781179912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_56
+      rect:
+        serializedVersion: 2
+        x: 4632
+        y: 73
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff49b9491b9744400800000000000000
+      internalID: 307504478177432831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_57
+      rect:
+        serializedVersion: 2
+        x: 4838
+        y: 105
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5054f9e8903215a50800000000000000
+      internalID: 6508021460481557765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_58
+      rect:
+        serializedVersion: 2
+        x: 4491
+        y: 72
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bf2281bf1bcca80800000000000000
+      internalID: -8445179509226669155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_59
+      rect:
+        serializedVersion: 2
+        x: 4684
+        y: 63
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bfc753eced95b30800000000000000
+      internalID: 4276694298407009118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_60
+      rect:
+        serializedVersion: 2
+        x: 4827
+        y: 76
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad90901258e75420800000000000000
+      internalID: 2618817147502108070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_61
+      rect:
+        serializedVersion: 2
+        x: 4375
+        y: 35
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5387a00d47b05efa0800000000000000
+      internalID: -5772194751070963659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_62
+      rect:
+        serializedVersion: 2
+        x: 4472
+        y: 36
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdcaa8505d4e2330800000000000000
+      internalID: 3687970152343326193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_63
+      rect:
+        serializedVersion: 2
+        x: 4659
+        y: 49
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6283b9d18266fb0800000000000000
+      internalID: -4654989057217517836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_64
+      rect:
+        serializedVersion: 2
+        x: 4708
+        y: 37
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa536289a16a2320800000000000000
+      internalID: 2533945121014242037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_65
+      rect:
+        serializedVersion: 2
+        x: 4805
+        y: 41
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3d7ae5afd1c3390800000000000000
+      internalID: -7837356290364419121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_66
+      rect:
+        serializedVersion: 2
+        x: 4396
+        y: 8
+        width: 64
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78631aa086a5abdd0800000000000000
+      internalID: -2469562042757859705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lovePlosion_67
+      rect:
+        serializedVersion: 2
+        x: 4732
+        y: 11
+        width: 53
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e25ab6e63c9d80f0800000000000000
+      internalID: -1113061773277506848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lovePlosion_0: 232965447729653039
+      lovePlosion_1: -6111773029607938375
+      lovePlosion_10: 6618785650670011562
+      lovePlosion_11: -8108169868055309841
+      lovePlosion_12: 1889857726568792401
+      lovePlosion_13: 9029394945893784012
+      lovePlosion_14: -7584353267392592589
+      lovePlosion_15: -5355784122360177448
+      lovePlosion_16: 2511725279202799908
+      lovePlosion_17: 3512540394163310921
+      lovePlosion_18: -2492826101100507524
+      lovePlosion_19: -3502706358991826917
+      lovePlosion_2: -668246603411528366
+      lovePlosion_20: -2030916102077399426
+      lovePlosion_21: -139703102707206060
+      lovePlosion_22: 2610006942247913893
+      lovePlosion_23: 9028098040888737000
+      lovePlosion_24: 4991630396726374592
+      lovePlosion_25: -4639470177605232223
+      lovePlosion_26: -2276434513500841678
+      lovePlosion_27: 7166294462755167114
+      lovePlosion_28: -8589747840410482099
+      lovePlosion_29: 5049769792940527229
+      lovePlosion_3: -6046928656722527074
+      lovePlosion_30: 7625530569343228605
+      lovePlosion_31: 4190753753281464281
+      lovePlosion_32: -1823366929996863335
+      lovePlosion_33: -3869712457380261933
+      lovePlosion_34: -1944362569822821776
+      lovePlosion_35: -9212566284960297405
+      lovePlosion_36: -4499068551178980105
+      lovePlosion_37: -773423113476145175
+      lovePlosion_38: 6359139049453243950
+      lovePlosion_39: -9095492153337854035
+      lovePlosion_4: -8946220730400325582
+      lovePlosion_40: 1692077983844950141
+      lovePlosion_41: -4774400017058878121
+      lovePlosion_42: 8614375068267952907
+      lovePlosion_43: 1032311412028600738
+      lovePlosion_44: -2895238398799019748
+      lovePlosion_45: 400649952440021004
+      lovePlosion_46: 5273802228937225284
+      lovePlosion_47: 2683336808978111452
+      lovePlosion_48: -8455271345697475595
+      lovePlosion_49: 8467029928394222491
+      lovePlosion_5: -7617958766133975707
+      lovePlosion_50: 4385080618529818321
+      lovePlosion_51: -8513945147309140983
+      lovePlosion_52: 1349963907584009488
+      lovePlosion_53: 8630298652683321269
+      lovePlosion_54: 5104427809105584246
+      lovePlosion_55: -2945694842781179912
+      lovePlosion_56: 307504478177432831
+      lovePlosion_57: 6508021460481557765
+      lovePlosion_58: -8445179509226669155
+      lovePlosion_59: 4276694298407009118
+      lovePlosion_6: 3900541978293749817
+      lovePlosion_60: 2618817147502108070
+      lovePlosion_61: -5772194751070963659
+      lovePlosion_62: 3687970152343326193
+      lovePlosion_63: -4654989057217517836
+      lovePlosion_64: 2533945121014242037
+      lovePlosion_65: -7837356290364419121
+      lovePlosion_66: -2469562042757859705
+      lovePlosion_67: -1113061773277506848
+      lovePlosion_7: 128438131618435455
+      lovePlosion_8: 5439823624087296847
+      lovePlosion_9: 282012281307176987
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

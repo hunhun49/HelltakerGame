@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: af212f95dadd8e148a7ead6beb3ede05
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -868607371954344864
+    second: TrapStickOut_0
+  - first:
+      213: -3283013566897257441
+    second: TrapStickOut_1
+  - first:
+      213: -7684443881832366658
+    second: TrapStickOut_2
+  - first:
+      213: -4725380146960688019
+    second: TrapStickOut_3
+  - first:
+      213: -1854745204647352412
+    second: TrapStickOut_4
+  - first:
+      213: -3177323259964190735
+    second: TrapStickOut_5
+  - first:
+      213: -495878226655619749
+    second: TrapStickOut_6
+  - first:
+      213: 2474256988282725933
+    second: TrapStickOut_7
+  - first:
+      213: 7610427013084525093
+    second: TrapStickOut_8
+  - first:
+      213: -7223873135315909014
+    second: TrapStickOut_9
+  - first:
+      213: 8742183289729729387
+    second: TrapStickOut_10
+  - first:
+      213: -164746452783517500
+    second: TrapStickOut_11
+  - first:
+      213: 8594860979644598103
+    second: TrapStickOut_12
+  - first:
+      213: -3871598874900878187
+    second: TrapStickOut_13
+  - first:
+      213: -2437525791484489609
+    second: TrapStickOut_14
+  - first:
+      213: 3165025551927912690
+    second: TrapStickOut_15
+  - first:
+      213: -3296385988845484569
+    second: TrapStickOut_16
+  - first:
+      213: -2534881767733340129
+    second: TrapStickOut_17
+  - first:
+      213: -839545147788244360
+    second: TrapStickOut_18
+  - first:
+      213: -592667141814752584
+    second: TrapStickOut_19
+  - first:
+      213: 1263291164090147325
+    second: TrapStickOut_20
+  - first:
+      213: 1475773169090802874
+    second: TrapStickOut_21
+  - first:
+      213: -3862684906816117397
+    second: TrapStickOut_22
+  - first:
+      213: -1093845051189357194
+    second: TrapStickOut_23
+  - first:
+      213: 1703301380241968186
+    second: TrapStickOut_24
+  - first:
+      213: -8555753992478104010
+    second: TrapStickOut_25
+  - first:
+      213: 1925453778844182504
+    second: TrapStickOut_26
+  - first:
+      213: 8519415988428551837
+    second: TrapStickOut_27
+  - first:
+      213: 2168235244407900323
+    second: TrapStickOut_28
+  - first:
+      213: 8369674808739407978
+    second: TrapStickOut_29
+  - first:
+      213: 1288779819816509911
+    second: TrapStickOut_30
+  - first:
+      213: -5089348435845969805
+    second: TrapStickOut_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TrapStickOut_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 61
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c2061823612f3f0800000000000000
+      internalID: -868607371954344864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 71
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f140d481e846072d0800000000000000
+      internalID: -3283013566897257441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_2
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 71
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd35fed00f5b5590800000000000000
+      internalID: -7684443881832366658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 61
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c99bfdac31c6eb0800000000000000
+      internalID: -4725380146960688019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_4
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 61
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7a220301f9246e0800000000000000
+      internalID: -1854745204647352412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_5
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 71
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff8f394451e7e3d0800000000000000
+      internalID: -3177323259964190735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_6
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 71
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55575051694e19f0800000000000000
+      internalID: -495878226655619749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_7
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 61
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26ae952f93565220800000000000000
+      internalID: 2474256988282725933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_8
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 61
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522b0ffeb0bad9960800000000000000
+      internalID: 7610427013084525093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 71
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66020b38a5afbb90800000000000000
+      internalID: -7223873135315909014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_10
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 71
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6342b94269725970800000000000000
+      internalID: 8742183289729729387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_11
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 61
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c035db59f3b6bdf0800000000000000
+      internalID: -164746452783517500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_12
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 61
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75705910684174770800000000000000
+      internalID: 8594860979644598103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_13
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 71
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c2bbcf551554ac0800000000000000
+      internalID: -3871598874900878187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_14
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 71
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770d6bb053b2c2ed0800000000000000
+      internalID: -2437525791484489609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_15
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 61
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8a2bf68fd6ceb20800000000000000
+      internalID: 3165025551927912690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 17
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e54a4c7862e042d0800000000000000
+      internalID: -3296385988845484569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_17
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 17
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f18d3ae667a42dcd0800000000000000
+      internalID: -2534881767733340129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_18
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 17
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87acd2dd2265954f0800000000000000
+      internalID: -839545147788244360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_19
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 8
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bae516ef5c66c7f0800000000000000
+      internalID: -592667141814752584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_20
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 8
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1ab7bde9c188110800000000000000
+      internalID: 1263291164090147325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_21
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 17
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4b5b8d0effa7410800000000000000
+      internalID: 1475773169090802874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_22
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 17
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6566f9ea8cf46ac0800000000000000
+      internalID: -3862684906816117397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_23
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 8
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6751a8ca8b1e1d0f0800000000000000
+      internalID: -1093845051189357194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_24
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 8
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c41c2b49753a710800000000000000
+      internalID: 1703301380241968186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_25
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 17
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63666bcf21bd34980800000000000000
+      internalID: -8555753992478104010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_26
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 17
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7e077a20698ba10800000000000000
+      internalID: 1925453778844182504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_27
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 8
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96311424bb0b3670800000000000000
+      internalID: 8519415988428551837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_28
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 8
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a84a6c877e171e10800000000000000
+      internalID: 2168235244407900323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_29
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 17
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a68a274e4ee072470800000000000000
+      internalID: 8369674808739407978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_30
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 8
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1ead9fa6aa2e110800000000000000
+      internalID: 1288779819816509911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TrapStickOut_31
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 8
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3780637ef800f59b0800000000000000
+      internalID: -5089348435845969805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TrapStickOut_0: -868607371954344864
+      TrapStickOut_1: -3283013566897257441
+      TrapStickOut_10: 8742183289729729387
+      TrapStickOut_11: -164746452783517500
+      TrapStickOut_12: 8594860979644598103
+      TrapStickOut_13: -3871598874900878187
+      TrapStickOut_14: -2437525791484489609
+      TrapStickOut_15: 3165025551927912690
+      TrapStickOut_16: -3296385988845484569
+      TrapStickOut_17: -2534881767733340129
+      TrapStickOut_18: -839545147788244360
+      TrapStickOut_19: -592667141814752584
+      TrapStickOut_2: -7684443881832366658
+      TrapStickOut_20: 1263291164090147325
+      TrapStickOut_21: 1475773169090802874
+      TrapStickOut_22: -3862684906816117397
+      TrapStickOut_23: -1093845051189357194
+      TrapStickOut_24: 1703301380241968186
+      TrapStickOut_25: -8555753992478104010
+      TrapStickOut_26: 1925453778844182504
+      TrapStickOut_27: 8519415988428551837
+      TrapStickOut_28: 2168235244407900323
+      TrapStickOut_29: 8369674808739407978
+      TrapStickOut_3: -4725380146960688019
+      TrapStickOut_30: 1288779819816509911
+      TrapStickOut_31: -5089348435845969805
+      TrapStickOut_4: -1854745204647352412
+      TrapStickOut_5: -3177323259964190735
+      TrapStickOut_6: -495878226655619749
+      TrapStickOut_7: 2474256988282725933
+      TrapStickOut_8: 7610427013084525093
+      TrapStickOut_9: -7223873135315909014
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
